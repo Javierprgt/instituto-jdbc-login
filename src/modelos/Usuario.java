@@ -1,0 +1,29 @@
+package modelos;
+
+public class Usuario {
+
+    public int getId() { return id; }
+
+    public String getUsuario() { return usuario; }
+
+    public String getPerfil() { return perfil; }
+
+    public int getEstudianteId() { return estudianteId; }
+
+    private int id, estudianteId;
+
+    private String usuario, perfil;
+
+    public Usuario(int id, String usuario, String perfil, int estudianteId) {
+
+        this.id = id;
+
+        this.usuario = usuario;
+
+        this.perfil = perfil;
+
+        this.estudianteId = estudianteId;
+
+    }
+
+}
